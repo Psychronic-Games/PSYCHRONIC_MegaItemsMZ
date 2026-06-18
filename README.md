@@ -2,13 +2,24 @@
 
 Adds Extra Functionality to Items in RPG Maker MZ.
 
-## What This Is
+## What It Does
 
-This repository contains a standalone **RPG Maker MZ plugin** from Psychronic.
+MEGA ITEMS MZ - Enhanced Items System.
 
-## Plugin File
+## Highlights
 
-- `PSYCHRONIC_MegaItemsMZ.js`
+- Color-coded item types (Consumable, Key Item, Equipment, etc.)
+- Enhanced item descriptions displayed in menu
+- Item quantity display
+- Effect indicators (healing, buffs, etc.)
+- Gradient backgrounds for categories
+- Improved two-column layout
+- Visual effect strength indicators
+
+## Compatibility
+
+- RPG Maker MZ
+- JavaScript plugin for `js/plugins/`
 
 ## Installation
 
@@ -23,6 +34,8 @@ This version was exported from the RPG Reactor Complex template source plugin fo
 ## Author
 
 Psychronic
+
+https://psychronic.itch.io
 
 ## License
 
